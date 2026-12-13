@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>LCARSWorkShelf</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.lcars.workshelf</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>LCARS WorkShelf</string>
+	<key>CFBundleDisplayName</key>
+	<string>LCARS WorkShelf</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>LCARS File Manager uses Finder to list and empty the Trash.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>LCARS Mail imports your contacts. LCARS Notebook uses your contacts to label imported conversations.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>LCARS Notebook records audio logs into the current note.</string>
+</dict>
+</plist>
